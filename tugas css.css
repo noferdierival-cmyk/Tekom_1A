@@ -1,0 +1,78 @@
+			
+			body {
+				font-family: noto-sans-meroitic, Arial, sans-serif;
+			}
+			
+			.header {
+				color: white;
+				background-color: orange;
+				text-align: center;
+				padding: 10px;
+				width: 100%;
+			}
+			
+			.left {
+				color: white;
+				background-color: black;
+				width: 25%;
+				height: 301px;
+				float: left;
+				padding-left: 10px;
+				padding-bottom: 28%;
+			}
+			
+			.main {
+				color: black;
+				background-color: white;
+				width: 70%;
+				height: 720px;
+				float: left;
+				padding-left: 10px;
+				
+			}
+			
+			.footer {
+				color: white;
+				background-color: #FF7F50;
+				padding: 2px;
+				clear: both;
+				text-align: center;
+				width: 105%;
+				height: 38px;
+				font-size: 13px;
+			}
+			
+			nav a {
+				color: white;
+				text-decoration: none;
+			}
+			
+			nav a:hover {
+				color:orange
+			}
+			
+			nav ul {
+				list-style: none;
+				padding-left: 0
+			}
+			
+			table {
+				border-collapse: collapse;
+				width: 100%;
+			}
+
+			th {
+				background-color: orange;
+				color: white;
+			}
+
+			th, td {
+				padding: 10px;
+				text-align: left;
+			}
+			th.program-studi {
+				width: 50%;
+			}
+			th.jenjang {
+				width: 15%
+			}		
